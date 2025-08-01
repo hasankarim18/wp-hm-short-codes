@@ -1,0 +1,30 @@
+.shortcode_wrap {
+  padding: 20px;
+  background-color: white;
+}
+
+.hm-sc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.hm-sc-table th,
+.hm-sc-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+.hm-sc-table th {
+  background-color: #f4f4f4;
+}
+.hm-copy-btn {
+  background: #0073aa;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.hm-copy-btn:hover {
+  background: #005f8d;
+}
