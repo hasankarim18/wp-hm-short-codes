@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 
 // Define plugin constants
 define('HMSC_PATH', plugin_dir_path(__FILE__));
-define('$HMSC_URL', plugin_dir_url(__FILE__));
+define('HMSC_URL', plugin_dir_url(__FILE__));
 
 class SHC_short_codes
 {

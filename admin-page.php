@@ -61,8 +61,8 @@ class HMSC_AMIN_PAGE
                         <tbody>
                             <?php
                             $shortcodes = [
-                                ['[hm_hello_world/]', 'Displays the Static Hello World shortcode'],
-                                ['[hm_hello_world] Your content here [/hm_hello_world]', 'Displays the Static Hello World shortcode'],
+                                ['[hm_hello_world type="default" /]', 'Avail able types are "default" "info", "danger", "success", "warning"'],
+                                ['[hm_hello_world type="default"] Your content here [/hm_hello_world]', 'DAvail able types are "default" "info", "danger", "success", "warning"'],
                             ];
 
                             foreach ($shortcodes as $sc) {

@@ -1,0 +1,42 @@
+/*  */
+.hm-box {
+  padding: 16px;
+  border-radius: 6px;
+  margin: 20px 0;
+  border: 1px solid transparent;
+  font-size: 16px;
+  line-height: 1.6;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Type Variations */
+
+.hm-box-default {
+  background-color: #f9f9f9;
+  border-color: #dcdcdc;
+  color: #333;
+}
+
+.hm-box-info {
+  background-color: #e6f4fa;
+  border-color: #46b6e3;
+  color: #075e8f;
+}
+
+.hm-box-success {
+  background-color: #e9f8ef;
+  border-color: #34c38f;
+  color: #276746;
+}
+
+.hm-box-warning {
+  background-color: #fff8e6;
+  border-color: #f7b84b;
+  color: #8a6d1c;
+}
+
+.hm-box-danger {
+  background-color: #fcebea;
+  border-color: #f46a6a;
+  color: #842029;
+}
