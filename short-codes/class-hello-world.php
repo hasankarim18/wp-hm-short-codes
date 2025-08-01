@@ -25,7 +25,8 @@ class StaticHelloWorld
             <?php
             if (!empty(trim($content))) {
                 ?>
-                <h4 class="hm-box hm-box-<?php echo esc_attr($attributes['type']); ?>"> <?php echo wp_kses_post($content); ?> </h4>
+                <h4 class="hm-box hm-box-<?php echo esc_attr($attributes['type']); ?>">
+                    <?php echo do_shortcode(wp_kses_post($content)); ?> </h4>
                 <?php
             } else {
                 ?>
